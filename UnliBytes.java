@@ -1069,8 +1069,6 @@ class SSTF {
     }
 }
 
-// Look disk scheduling: the head serves requests in one direction, then reverses at the last request
-
 class Look {
     static int size;
     static int disk_size;
